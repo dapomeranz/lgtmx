@@ -1,0 +1,29 @@
+{
+  "name": "lgtmx",
+  "version": "0.1.0",
+  "description": "Looks good to me: auto-lint and format JS/TS/CSS/HTML with oxlint + oxfmt, then commit and push straight to main.",
+  "type": "module",
+  "bin": {
+    "lgtmx": "bin/lgtmx.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "lint",
+    "format",
+    "oxlint",
+    "oxfmt",
+    "oxc",
+    "git",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "oxfmt": "0.59.0",
+    "oxlint": "1.74.0"
+  }
+}
